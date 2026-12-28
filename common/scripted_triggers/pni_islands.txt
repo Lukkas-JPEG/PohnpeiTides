@@ -1,0 +1,21 @@
+﻿# County title scope. Keep the original borders even after de jure drift.
+pni_is_island_county = {
+ OR = {
+  this = title:c_pni_babeldaob
+  this = title:c_pni_koror
+  this = title:c_pni_yap
+  this = title:c_pni_ulithi
+  this = title:c_pni_guam
+  this = title:c_pni_rota
+  this = title:c_pni_saipan
+  this = title:c_pni_chuuk
+  this = title:c_pni_mortlocks
+  this = title:c_pni_madolenihmw
+  this = title:c_pni_sokehs
+  this = title:c_pni_salapwuk
+  this = title:c_pni_wene
+  this = title:c_pni_kosrae
+  this = title:c_pni_ralik
+  this = title:c_pni_ratak
+ }
+}

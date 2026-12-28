@@ -1,0 +1,81 @@
+﻿c_pni_babeldaob = {
+ 867.1.1 = { holder = pni_babeldaob_867 government = tribal_government liege = 0 }
+ 1066.9.15 = { holder = pni_babeldaob_1066 government = tribal_government liege = 0 }
+ 1178.10.1 = { holder = pni_babeldaob_1178 government = tribal_government liege = 0 }
+}
+c_pni_koror = {
+ 867.1.1 = { holder = pni_koror_867 government = tribal_government liege = 0 }
+ 1066.9.15 = { holder = pni_koror_1066 government = tribal_government liege = 0 }
+ 1178.10.1 = { holder = pni_koror_1178 government = tribal_government liege = 0 }
+}
+c_pni_yap = {
+ 867.1.1 = { holder = pni_yap_867 government = tribal_government liege = 0 }
+ 1066.9.15 = { holder = pni_yap_1066 government = tribal_government liege = 0 }
+ 1178.10.1 = { holder = pni_yap_1178 government = tribal_government liege = 0 }
+}
+c_pni_ulithi = {
+ 867.1.1 = { holder = pni_ulithi_867 government = tribal_government liege = 0 }
+ 1066.9.15 = { holder = pni_ulithi_1066 government = tribal_government liege = 0 }
+ 1178.10.1 = { holder = pni_ulithi_1178 government = tribal_government liege = 0 }
+}
+c_pni_guam = {
+ 867.1.1 = { holder = pni_guam_867 government = tribal_government liege = 0 }
+ 1066.9.15 = { holder = pni_guam_1066 government = tribal_government liege = 0 }
+ 1178.10.1 = { holder = pni_guam_1178 government = tribal_government liege = 0 }
+}
+c_pni_rota = {
+ 867.1.1 = { holder = pni_rota_867 government = tribal_government liege = 0 }
+ 1066.9.15 = { holder = pni_rota_1066 government = tribal_government liege = 0 }
+ 1178.10.1 = { holder = pni_rota_1178 government = tribal_government liege = 0 }
+}
+c_pni_saipan = {
+ 867.1.1 = { holder = pni_saipan_867 government = tribal_government liege = 0 }
+ 1066.9.15 = { holder = pni_saipan_1066 government = tribal_government liege = 0 }
+ 1178.10.1 = { holder = pni_saipan_1178 government = tribal_government liege = 0 }
+}
+c_pni_chuuk = {
+ 867.1.1 = { holder = pni_chuuk_867 government = tribal_government liege = 0 }
+ 1066.9.15 = { holder = pni_chuuk_1066 government = tribal_government liege = 0 }
+ 1178.10.1 = { holder = pni_chuuk_1178 government = tribal_government liege = 0 }
+}
+c_pni_mortlocks = {
+ 867.1.1 = { holder = pni_mortlocks_867 government = tribal_government liege = 0 }
+ 1066.9.15 = { holder = pni_mortlocks_1066 government = tribal_government liege = 0 }
+ 1178.10.1 = { holder = pni_mortlocks_1178 government = tribal_government liege = 0 }
+}
+c_pni_madolenihmw = {
+ 867.1.1 = { holder = pni_madolenihmw_867 government = tribal_government liege = 0 }
+ 1066.9.15 = { holder = pni_madolenihmw_1066 government = tribal_government liege = 0 }
+ 1178.10.1 = { holder = pni_madolenihmw_1178 government = tribal_government liege = 0 }
+}
+c_pni_sokehs = {
+ 867.1.1 = { holder = pni_sokehs_867 government = tribal_government liege = 0 }
+ 1066.9.15 = { holder = pni_sokehs_1066 government = tribal_government liege = d_pni_pohnpei }
+ 1178.10.1 = { holder = pni_sokehs_1178 government = tribal_government liege = d_pni_pohnpei }
+}
+c_pni_salapwuk = {
+ 867.1.1 = { holder = pni_salapwuk_867 government = tribal_government liege = 0 }
+ 1066.9.15 = { holder = pni_salapwuk_1066 government = tribal_government liege = d_pni_pohnpei }
+ 1178.10.1 = { holder = pni_salapwuk_1178 government = tribal_government liege = d_pni_pohnpei }
+}
+c_pni_wene = {
+ 867.1.1 = { holder = pni_wene_867 government = tribal_government liege = 0 }
+ 1066.9.15 = { holder = pni_wene_1066 government = tribal_government liege = d_pni_pohnpei }
+ 1178.10.1 = { holder = pni_wene_1178 government = tribal_government liege = d_pni_pohnpei }
+}
+c_pni_kosrae = {
+ 867.1.1 = { holder = pni_kosrae_867 government = tribal_government liege = 0 }
+ 1066.9.15 = { holder = pni_kosrae_1066 government = tribal_government liege = 0 }
+ 1178.10.1 = { holder = pni_kosrae_1178 government = tribal_government liege = 0 }
+}
+c_pni_ralik = {
+ 867.1.1 = { holder = pni_ralik_867 government = tribal_government liege = 0 }
+ 1066.9.15 = { holder = pni_ralik_1066 government = tribal_government liege = 0 }
+ 1178.10.1 = { holder = pni_ralik_1178 government = tribal_government liege = 0 }
+}
+c_pni_ratak = {
+ 867.1.1 = { holder = pni_ratak_867 government = tribal_government liege = 0 }
+ 1066.9.15 = { holder = pni_ratak_1066 government = tribal_government liege = 0 }
+ 1178.10.1 = { holder = pni_ratak_1178 government = tribal_government liege = 0 }
+}
+d_pni_pohnpei = { 1066.9.15 = { holder = pni_madolenihmw_1066 liege = 0 government = tribal_government } 1178.10.1 = { holder = pni_madolenihmw_1178 liege = 0 government = tribal_government } }

@@ -1,0 +1,6 @@
+﻿name_list_pni_pohnpeian = {
+ male_names = { Pni_olisihpa Pni_olosohpa Pni_isokelekel Pni_sapikini Pni_luelen Pni_mwehi Pni_soulik Pni_kelep }
+ female_names = { Pni_lipeitato Pni_limwetu Pni_lioramanipwel Pni_limwohdeleng Pni_lisapw Pni_likiti Pni_lipei Pni_liwene }
+ dynasty_names = { dynn_pni_dipwilap dynn_pni_sounkawad dynn_pni_dipwinwai dynn_pni_dipwenpahnmei dynn_pni_dipwinpehpe dynn_pni_pwuton }
+ cadet_dynasty_names = { dynn_pni_dipwilap dynn_pni_sounkawad dynn_pni_dipwinwai dynn_pni_dipwenpahnmei dynn_pni_dipwinpehpe dynn_pni_pwuton }
+}

@@ -1,0 +1,14 @@
+﻿pni_complete_nan_madol_effect = {
+ title:b_pni_nan_madol.title_province = {
+  if = {
+   limit = { NOT = { province_has_district = pni_nan_madol_01_district } }
+   set_great_district = pni_nan_madol_01_district
+  }
+  great_district ?= {
+   if = {
+    limit = { NOT = { has_building = pni_nan_madol_01 } }
+    add_building = pni_nan_madol_01
+   }
+  }
+ }
+}

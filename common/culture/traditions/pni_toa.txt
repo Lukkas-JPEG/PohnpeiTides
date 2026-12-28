@@ -1,0 +1,16 @@
+﻿tradition_pni_toa = {
+ category = combat
+ layers = { 0 = martial 1 = asian 4 = fight.dds }
+ is_shown = { has_cultural_tradition = tradition_pni_sails }
+ parameters = {
+  strength_in_numbers_heavy_maa_ban = yes
+  unlock_maa_pni_koa = yes
+  unlock_maa_pni_outrigger = yes
+ }
+ character_modifier = {
+  # 4 points x 5 percent damage per point in Florin.
+  controlled_province_advantage = 4
+  coastal_advantage = 8
+ }
+ cost = { prestige = { add = { value = tradition_double_base_cost desc = BASE } } }
+}

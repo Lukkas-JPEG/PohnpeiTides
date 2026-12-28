@@ -1,0 +1,285 @@
+﻿pni_debug_open_decision = {
+ selection_tooltip = pni_debug_open_decision_tooltip
+ picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+ decision_group_type = pni_debug
+ sort_order = 100
+ ai_check_interval = 0
+ should_create_alert = { always = no }
+ is_shown = {
+  is_ai = no
+  is_landed = yes
+  NOT = { has_character_flag = pni_debug_open }
+ }
+ effect = {
+  custom_tooltip = pni_debug_open_decision_effect
+  hidden_effect = {
+   add_character_flag = pni_debug_open
+  }
+ }
+ ai_will_do = { base = 0 }
+}
+
+pni_debug_prepare_decision = {
+ selection_tooltip = pni_debug_prepare_decision_tooltip
+ picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+ decision_group_type = pni_debug
+ sort_order = 99
+ ai_check_interval = 0
+ should_create_alert = { always = no }
+ is_shown = {
+  is_ai = no
+  is_landed = yes
+  has_character_flag = pni_debug_open
+ }
+ is_valid = {
+  is_independent_ruler = yes
+  is_adult = yes
+  is_at_war = no
+  capital_county = { pni_is_island_county = yes }
+  NOT = { has_global_variable = pni_tangata_moana_founded }
+  OR = { has_title = title:k_pni_micronesia NOT = { exists = title:k_pni_micronesia.holder } }
+ }
+ effect = {
+  custom_tooltip = pni_debug_prepare_decision_effect
+  hidden_effect = {
+   if = {
+    limit = { NOT = { has_title = title:k_pni_micronesia } }
+    create_title_and_vassal_change = { type = created save_scope_as = pni_debug_crown }
+    title:k_pni_micronesia = {
+     change_title_holder = { holder = root change = scope:pni_debug_crown }
+    }
+    resolve_title_and_vassal_change = scope:pni_debug_crown
+   }
+   create_title_and_vassal_change = { type = swear_fealty save_scope_as = pni_debug_fealty add_claim_on_loss = no }
+   every_independent_ruler = {
+    limit = {
+     this != root
+     is_ai = yes
+     is_landed = yes
+     highest_held_title_tier < tier_kingdom
+     capital_county ?= { pni_is_island_county = yes }
+    }
+    change_liege = { liege = root change = scope:pni_debug_fealty }
+   }
+   resolve_title_and_vassal_change = scope:pni_debug_fealty
+   if = {
+    limit = { OR = { has_realm_law = tribal_authority_0 has_realm_law = tribal_authority_1 } }
+    add_realm_law = tribal_authority_2
+   }
+   else_if = {
+    limit = { OR = { has_realm_law = crown_authority_0 has_realm_law = crown_authority_1 } }
+    add_realm_law = crown_authority_2
+   }
+   add_prestige = 2000
+   add_piety = 1000
+  }
+ }
+ ai_will_do = { base = 0 }
+}
+
+pni_debug_resources_decision = {
+ selection_tooltip = pni_debug_resources_decision_tooltip
+ picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+ decision_group_type = pni_debug
+ sort_order = 98
+ ai_check_interval = 0
+ should_create_alert = { always = no }
+ is_shown = {
+  is_ai = no
+  is_landed = yes
+  has_character_flag = pni_debug_open
+ }
+ effect = {
+  add_gold = 1000
+  add_prestige = 2000
+  add_piety = 1000
+ }
+ ai_will_do = { base = 0 }
+}
+
+pni_debug_culture_decision = {
+ selection_tooltip = pni_debug_culture_decision_tooltip
+ picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+ decision_group_type = pni_debug
+ sort_order = 97
+ ai_check_interval = 0
+ should_create_alert = { always = no }
+ is_shown = {
+  is_ai = no
+  is_landed = yes
+  has_character_flag = pni_debug_open
+ }
+ effect = {
+  set_culture = culture:pni_pohnpeian
+  set_character_faith = faith:pni_sapw
+  set_character_rite = rite:pni_sapw
+ }
+ ai_will_do = { base = 0 }
+}
+
+pni_debug_troops_decision = {
+ selection_tooltip = pni_debug_troops_decision_tooltip
+ picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+ decision_group_type = pni_debug
+ sort_order = 96
+ ai_check_interval = 0
+ should_create_alert = { always = no }
+ is_shown = {
+  is_ai = no
+  is_landed = yes
+  has_character_flag = pni_debug_open
+ }
+ effect = {
+  custom_tooltip = pni_debug_troops_decision_effect
+  hidden_effect = {
+   spawn_army = {
+    location = root.capital_province
+    origin = root.capital_province
+    name = pni_debug_army
+    inheritable = no
+    men_at_arms = { type = pni_saudeleur_warriors stacks = 1 }
+    men_at_arms = { type = pni_koa_warriors stacks = 1 }
+    men_at_arms = { type = pni_outrigger_raiders stacks = 1 }
+   }
+  }
+ }
+ ai_will_do = { base = 0 }
+}
+
+pni_debug_landing_decision = {
+ selection_tooltip = pni_debug_landing_decision_tooltip
+ picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+ decision_group_type = pni_debug
+ sort_order = 95
+ ai_check_interval = 0
+ should_create_alert = { always = no }
+ is_shown = {
+  is_ai = no
+  is_landed = yes
+  has_character_flag = pni_debug_open
+ }
+ effect = {
+  add_character_modifier = { modifier = pni_reef_assault days = 30 }
+ }
+ ai_will_do = { base = 0 }
+}
+
+pni_debug_sites_decision = {
+ selection_tooltip = pni_debug_sites_decision_tooltip
+ picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+ decision_group_type = pni_debug
+ sort_order = 94
+ ai_check_interval = 0
+ should_create_alert = { always = no }
+ is_shown = {
+  is_ai = no
+  is_landed = yes
+  has_character_flag = pni_debug_open
+ }
+ effect = {
+  custom_tooltip = pni_debug_sites_decision_effect
+  hidden_effect = {
+   title:c_pni_madolenihmw = {
+    set_county_faith = faith:pni_sapw
+    set_county_rite = rite:pni_sapw
+    holder ?= {
+     if = {
+      limit = { is_ai = yes }
+      set_character_faith = faith:pni_sapw
+      set_character_rite = rite:pni_sapw
+     }
+    }
+   }
+   title:c_pni_kosrae = {
+    set_county_faith = faith:pni_sapw
+    set_county_rite = rite:pni_sapw
+    holder ?= {
+     if = {
+      limit = { is_ai = yes }
+      set_character_faith = faith:pni_sapw
+      set_character_rite = rite:pni_sapw
+     }
+    }
+   }
+   title:c_pni_ratak = {
+    set_county_faith = faith:pni_sapw
+    set_county_rite = rite:pni_sapw
+    holder ?= {
+     if = {
+      limit = { is_ai = yes }
+      set_character_faith = faith:pni_sapw
+      set_character_rite = rite:pni_sapw
+     }
+    }
+   }
+   title:c_pni_yap = {
+    set_county_faith = faith:pni_sapw
+    set_county_rite = rite:pni_sapw
+    holder ?= {
+     if = {
+      limit = { is_ai = yes }
+      set_character_faith = faith:pni_sapw
+      set_character_rite = rite:pni_sapw
+     }
+    }
+   }
+   title:c_pni_chuuk = {
+    set_county_faith = faith:pni_sapw
+    set_county_rite = rite:pni_sapw
+    holder ?= {
+     if = {
+      limit = { is_ai = yes }
+      set_character_faith = faith:pni_sapw
+      set_character_rite = rite:pni_sapw
+     }
+    }
+   }
+  }
+ }
+ ai_will_do = { base = 0 }
+}
+
+pni_debug_madol_decision = {
+ selection_tooltip = pni_debug_madol_decision_tooltip
+ picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+ decision_group_type = pni_debug
+ sort_order = 93
+ ai_check_interval = 0
+ should_create_alert = { always = no }
+ is_shown = {
+  is_ai = no
+  is_landed = yes
+  has_character_flag = pni_debug_open
+ }
+ is_valid = {
+  title:b_pni_nan_madol.title_province = { NOT = { province_has_district = pni_nan_madol_01_district } }
+ }
+ effect = {
+  custom_tooltip = pni_debug_madol_decision_effect
+  hidden_effect = {
+   pni_complete_nan_madol_effect = yes
+  }
+ }
+ ai_will_do = { base = 0 }
+}
+
+pni_debug_close_decision = {
+ selection_tooltip = pni_debug_close_decision_tooltip
+ picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+ decision_group_type = pni_debug
+ sort_order = 92
+ ai_check_interval = 0
+ should_create_alert = { always = no }
+ is_shown = {
+  is_ai = no
+  is_landed = yes
+  has_character_flag = pni_debug_open
+ }
+ effect = {
+  custom_tooltip = pni_debug_close_decision_effect
+  hidden_effect = {
+   remove_character_flag = pni_debug_open
+  }
+ }
+ ai_will_do = { base = 0 }
+}

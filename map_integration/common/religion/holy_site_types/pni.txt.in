@@ -1,0 +1,20 @@
+﻿pni_idehd = {
+ county = c_pni_madolenihmw
+ faith_character_modifier = { monthly_piety = 1 }
+}
+pni_majuro = {
+ county = c_pni_ratak
+ faith_character_modifier = { learning = 1 }
+}
+pni_chuuk_lagoon = {
+ county = c_pni_chuuk
+ faith_character_modifier = { diplomacy = 1 }
+}
+pni_yap_stones = {
+ county = c_pni_yap
+ faith_character_modifier = { build_gold_cost = -0.05 }
+}
+pni_lelu = {
+ county = c_pni_kosrae
+ faith_character_modifier = { naval_movement_speed_mult = 0.05 }
+}

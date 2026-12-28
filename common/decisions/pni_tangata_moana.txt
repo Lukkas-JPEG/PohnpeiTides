@@ -1,0 +1,96 @@
+﻿pni_unite_tangata_moana_decision = {
+ picture = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+ decision_group_type = major
+ sort_order = 100
+ ai_check_interval = 0
+ desc = pni_unite_tangata_moana_decision_desc
+ selection_tooltip = pni_unite_tangata_moana_decision_tooltip
+
+ is_shown = {
+  is_ai = no
+  is_landed = yes
+  NOT = { has_global_variable = pni_tangata_moana_founded }
+  OR = {
+   has_title = title:k_pni_micronesia
+   capital_county ?= { pni_is_island_county = yes }
+  }
+ }
+ is_valid = {
+  is_adult = yes
+  is_independent_ruler = yes
+  is_at_war = no
+  has_title = title:k_pni_micronesia
+  OR = {
+   has_realm_law = tribal_authority_2
+   has_realm_law = tribal_authority_3
+   has_realm_law = crown_authority_2
+   has_realm_law = crown_authority_3
+  }
+  # Individual requirements let the player see exactly which islands remain.
+  completely_controls = title:c_pni_babeldaob
+  completely_controls = title:c_pni_koror
+  completely_controls = title:c_pni_yap
+  completely_controls = title:c_pni_ulithi
+  completely_controls = title:c_pni_guam
+  completely_controls = title:c_pni_rota
+  completely_controls = title:c_pni_saipan
+  completely_controls = title:c_pni_chuuk
+  completely_controls = title:c_pni_mortlocks
+  completely_controls = title:c_pni_madolenihmw
+  completely_controls = title:c_pni_sokehs
+  completely_controls = title:c_pni_salapwuk
+  completely_controls = title:c_pni_wene
+  completely_controls = title:c_pni_kosrae
+  completely_controls = title:c_pni_ralik
+  completely_controls = title:c_pni_ratak
+ }
+ cost = { prestige = 1000 piety = 500 }
+
+ effect = {
+  custom_tooltip = pni_tangata_moana_realm_tt
+  custom_tooltip = pni_tangata_moana_culture_tt
+  custom_tooltip = pni_tangata_moana_faith_tt
+  custom_tooltip = pni_nan_madol_tt
+  hidden_effect = {
+   set_global_variable = { name = pni_tangata_moana_founded value = yes }
+   title:k_pni_micronesia = { set_title_name = k_pni_tangata_moana }
+   if = {
+    limit = { has_realm_law = tribal_authority_2 }
+    add_realm_law = tribal_authority_3
+   }
+   else_if = {
+    limit = { has_realm_law = crown_authority_2 }
+    add_realm_law = crown_authority_3
+   }
+
+   pni_complete_nan_madol_effect = yes
+
+   # Capture the founder's and each county's knowledge before conversion.
+   culture = { save_scope_as = pni_founder_culture }
+   culture:pni_tangata_moana = {
+    reset_culture_creation_date = yes
+    get_all_innovations_from = scope:pni_founder_culture
+   }
+   every_sub_realm_county = {
+    limit = { pni_is_island_county = yes }
+    culture = { save_scope_as = pni_local_culture }
+    culture:pni_tangata_moana = { get_all_innovations_from = scope:pni_local_culture }
+    set_county_culture = culture:pni_tangata_moana
+    set_county_faith = root.faith
+    set_county_rite = root.rite
+    change_county_control = 100
+   }
+   set_culture = culture:pni_tangata_moana
+   every_vassal_or_below = {
+    limit = {
+     is_landed = yes
+     capital_county ?= { pni_is_island_county = yes }
+    }
+    set_culture = culture:pni_tangata_moana
+    set_character_faith = root.faith
+    set_character_rite = root.rite
+   }
+  }
+ }
+ ai_will_do = { base = 0 }
+}

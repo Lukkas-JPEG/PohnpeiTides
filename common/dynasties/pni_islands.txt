@@ -1,0 +1,16 @@
+﻿pni_line_babeldaob = { name = dynn_pni_line_babeldaob culture = pni_palauan }
+pni_line_koror = { name = dynn_pni_line_koror culture = pni_palauan }
+pni_line_yap = { name = dynn_pni_line_yap culture = pni_yapese }
+pni_line_ulithi = { name = dynn_pni_line_ulithi culture = pni_yapese }
+pni_line_guam = { name = dynn_pni_line_guam culture = pni_chamorro }
+pni_line_rota = { name = dynn_pni_line_rota culture = pni_chamorro }
+pni_line_saipan = { name = dynn_pni_line_saipan culture = pni_chamorro }
+pni_line_chuuk = { name = dynn_pni_line_chuuk culture = pni_chuukese }
+pni_line_mortlocks = { name = dynn_pni_line_mortlocks culture = pni_chuukese }
+pni_line_madolenihmw = { name = dynn_pni_line_madolenihmw culture = pni_pohnpeian }
+pni_line_sokehs = { name = dynn_pni_line_sokehs culture = pni_pohnpeian }
+pni_line_salapwuk = { name = dynn_pni_line_salapwuk culture = pni_pohnpeian }
+pni_line_wene = { name = dynn_pni_line_wene culture = pni_pohnpeian }
+pni_line_kosrae = { name = dynn_pni_line_kosrae culture = pni_kosraean }
+pni_line_ralik = { name = dynn_pni_line_ralik culture = pni_marshallese }
+pni_line_ratak = { name = dynn_pni_line_ratak culture = pni_marshallese }

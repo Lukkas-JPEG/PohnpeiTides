@@ -1,0 +1,125 @@
+﻿pni_palauan = {
+ color = { 71 201 154 }
+ ethos = ethos_communal
+ heritage = heritage_austronesian
+ language = language_austronesian
+ martial_custom = martial_custom_male_only
+ head_determination = head_determination_domain
+ traditions = { tradition_pni_toa tradition_fishermen tradition_pni_sails }
+ dlc_tradition = {
+  trait = tradition_pni_maritime
+  requires_dlc_flag = all_under_heaven
+  fallback = tradition_seafaring
+ }
+ name_list = name_list_pni_pohnpeian
+ coa_gfx = { burman_group_coa_gfx }
+ building_gfx = { southeast_asian_building_gfx }
+ clothing_gfx = { malay_clothing_gfx southeast_asian_clothing_gfx }
+ unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
+ ethnicities = { 100 = asian_austronesian }
+}
+
+pni_yapese = {
+ color = { 71 88 201 }
+ ethos = ethos_communal
+ heritage = heritage_austronesian
+ language = language_austronesian
+ martial_custom = martial_custom_male_only
+ head_determination = head_determination_domain
+ traditions = { tradition_pni_toa tradition_fishermen tradition_pni_sails }
+ dlc_tradition = {
+  trait = tradition_pni_maritime
+  requires_dlc_flag = all_under_heaven
+  fallback = tradition_seafaring
+ }
+ name_list = name_list_pni_pohnpeian
+ coa_gfx = { burman_group_coa_gfx }
+ building_gfx = { southeast_asian_building_gfx }
+ clothing_gfx = { malay_clothing_gfx southeast_asian_clothing_gfx }
+ unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
+ ethnicities = { 100 = asian_austronesian }
+}
+
+pni_chamorro = {
+ color = { 201 71 190 }
+ ethos = ethos_communal
+ heritage = heritage_austronesian
+ language = language_austronesian
+ martial_custom = martial_custom_male_only
+ head_determination = head_determination_domain
+ traditions = { tradition_pni_toa tradition_fishermen tradition_pni_sails }
+ dlc_tradition = {
+  trait = tradition_pni_maritime
+  requires_dlc_flag = all_under_heaven
+  fallback = tradition_seafaring
+ }
+ name_list = name_list_pni_pohnpeian
+ coa_gfx = { burman_group_coa_gfx }
+ building_gfx = { southeast_asian_building_gfx }
+ clothing_gfx = { malay_clothing_gfx southeast_asian_clothing_gfx }
+ unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
+ ethnicities = { 100 = asian_austronesian }
+}
+
+pni_chuukese = {
+ color = { 201 111 71 }
+ ethos = ethos_communal
+ heritage = heritage_austronesian
+ language = language_austronesian
+ martial_custom = martial_custom_male_only
+ head_determination = head_determination_domain
+ traditions = { tradition_pni_toa tradition_fishermen tradition_pni_sails }
+ dlc_tradition = {
+  trait = tradition_pni_maritime
+  requires_dlc_flag = all_under_heaven
+  fallback = tradition_seafaring
+ }
+ name_list = name_list_pni_pohnpeian
+ coa_gfx = { burman_group_coa_gfx }
+ building_gfx = { southeast_asian_building_gfx }
+ clothing_gfx = { malay_clothing_gfx southeast_asian_clothing_gfx }
+ unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
+ ethnicities = { 100 = asian_austronesian }
+}
+
+pni_kosraean = {
+ color = { 71 201 170 }
+ ethos = ethos_communal
+ heritage = heritage_austronesian
+ language = language_austronesian
+ martial_custom = martial_custom_male_only
+ head_determination = head_determination_domain
+ traditions = { tradition_pni_toa tradition_fishermen tradition_pni_sails }
+ dlc_tradition = {
+  trait = tradition_pni_maritime
+  requires_dlc_flag = all_under_heaven
+  fallback = tradition_seafaring
+ }
+ name_list = name_list_pni_pohnpeian
+ coa_gfx = { burman_group_coa_gfx }
+ building_gfx = { southeast_asian_building_gfx }
+ clothing_gfx = { malay_clothing_gfx southeast_asian_clothing_gfx }
+ unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
+ ethnicities = { 100 = asian_austronesian }
+}
+
+pni_marshallese = {
+ color = { 71 73 201 }
+ ethos = ethos_communal
+ heritage = heritage_austronesian
+ language = language_austronesian
+ martial_custom = martial_custom_male_only
+ head_determination = head_determination_domain
+ traditions = { tradition_pni_toa tradition_fishermen tradition_pni_sails }
+ dlc_tradition = {
+  trait = tradition_pni_maritime
+  requires_dlc_flag = all_under_heaven
+  fallback = tradition_seafaring
+ }
+ name_list = name_list_pni_pohnpeian
+ coa_gfx = { burman_group_coa_gfx }
+ building_gfx = { southeast_asian_building_gfx }
+ clothing_gfx = { malay_clothing_gfx southeast_asian_clothing_gfx }
+ unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
+ ethnicities = { 100 = asian_austronesian }
+}

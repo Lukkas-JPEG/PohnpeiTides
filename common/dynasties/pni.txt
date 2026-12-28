@@ -1,0 +1,1 @@
+﻿pni_saudeleur = { name = dynn_pni_saudeleur culture = pni_pohnpeian }

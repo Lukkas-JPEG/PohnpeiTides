@@ -1,0 +1,27 @@
+﻿tradition_pni_sails = {
+ category = regional
+ layers = { 0 = diplo 1 = asian 4 = boat.dds }
+ is_shown = { OR = { this = culture:pni_pohnpeian this = culture:pni_tangata_moana this = culture:pni_palauan this = culture:pni_yapese this = culture:pni_chamorro this = culture:pni_chuukese this = culture:pni_kosraean this = culture:pni_marshallese } }
+ parameters = { unlock_maa_pni_saudeleur = yes }
+ character_modifier = {
+  naval_movement_speed_mult = 0.05
+  no_disembark_penalty = yes
+ }
+ cost = { prestige = { add = { value = tradition_double_base_cost desc = BASE } } }
+}
+tradition_pni_groves = {
+ category = regional
+ layers = { 0 = steward 1 = indian 4 = farmland.dds }
+ is_shown = { OR = { this = culture:pni_pohnpeian this = culture:pni_tangata_moana } }
+ character_modifier = { supply_capacity_mult = 0.25 }
+ county_modifier = { agricultural_tax_mult = 0.15 prosperity_growth_factor = 0.10 }
+ cost = { prestige = { add = { value = tradition_double_base_cost desc = BASE } } }
+}
+tradition_pni_stone = {
+ category = regional
+ layers = { 0 = steward 1 = asian 4 = wall.dds }
+ is_shown = { OR = { this = culture:pni_pohnpeian this = culture:pni_tangata_moana } }
+ character_modifier = { build_gold_cost = -0.10 }
+ province_modifier = { garrison_size = 0.15 }
+ cost = { prestige = { add = { value = tradition_double_base_cost desc = BASE } } }
+}

@@ -1,0 +1,6 @@
+﻿pni_sapw = {
+ faith = pni_sapw
+ color = { 15 152 143 }
+ tenets = { tenet_ancestor_worship tenet_sanctity_of_nature tenet_ritual_celebrations }
+ doctrines = { doctrine_diet_unrestricted doctrine_alcohol_permitted unreformed_faith_doctrine }
+}

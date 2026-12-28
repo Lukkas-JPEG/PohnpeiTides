@@ -1,0 +1,28 @@
+﻿13475 = { culture = pni_palauan faith = pni_sapw rite = pni_sapw holding = tribal_holding }
+13476 = { holding = none }
+13477 = { culture = pni_palauan faith = pni_sapw rite = pni_sapw holding = tribal_holding }
+13478 = { holding = none }
+13479 = { culture = pni_yapese faith = pni_sapw rite = pni_sapw holding = tribal_holding }
+13480 = { holding = none }
+13481 = { culture = pni_yapese faith = pni_sapw rite = pni_sapw holding = tribal_holding }
+13482 = { culture = pni_chamorro faith = pni_sapw rite = pni_sapw holding = tribal_holding }
+13483 = { holding = none }
+13484 = { culture = pni_chamorro faith = pni_sapw rite = pni_sapw holding = tribal_holding }
+13485 = { culture = pni_chamorro faith = pni_sapw rite = pni_sapw holding = tribal_holding }
+13486 = { holding = none }
+13487 = { culture = pni_chuukese faith = pni_sapw rite = pni_sapw holding = tribal_holding }
+13488 = { holding = none }
+13489 = { holding = none }
+13490 = { culture = pni_chuukese faith = pni_sapw rite = pni_sapw holding = tribal_holding }
+13491 = { culture = pni_pohnpeian faith = pni_sapw rite = pni_sapw holding = tribal_holding }
+13492 = { holding = none }
+13493 = { culture = pni_pohnpeian faith = pni_sapw rite = pni_sapw holding = tribal_holding }
+13494 = { holding = none }
+13495 = { culture = pni_pohnpeian faith = pni_sapw rite = pni_sapw holding = tribal_holding }
+13496 = { culture = pni_pohnpeian faith = pni_sapw rite = pni_sapw holding = tribal_holding }
+13497 = { culture = pni_kosraean faith = pni_sapw rite = pni_sapw holding = tribal_holding }
+13498 = { holding = none }
+13499 = { culture = pni_marshallese faith = pni_sapw rite = pni_sapw holding = tribal_holding }
+13500 = { holding = none }
+13501 = { culture = pni_marshallese faith = pni_sapw rite = pni_sapw holding = tribal_holding }
+13502 = { holding = none }

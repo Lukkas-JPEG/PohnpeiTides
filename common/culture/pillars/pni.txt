@@ -1,0 +1,1 @@
+﻿language_pni_pohnpeian = { type = language color = { 0.07 0.64 0.62 } }

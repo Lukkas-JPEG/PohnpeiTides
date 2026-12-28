@@ -1,0 +1,24 @@
+﻿pni_saudeleur_warriors = {
+ type = skirmishers
+ damage = 21
+ toughness = 11
+ pursuit = 14
+ screen = 12
+ control_value = 2
+ can_recruit = {
+  valid_for_maa_trigger = { PARAMETER = unlock_maa_pni_saudeleur }
+ }
+ terrain_bonus = {
+  jungle = { damage = 5 toughness = 4 screen = 4 }
+  wetlands = { toughness = 3 screen = 6 }
+  hills = { damage = 4 pursuit = 3 }
+ }
+ counters = { heavy_infantry = 1 }
+ buy_cost = { gold = skirmisher_recruitment_cost }
+ low_maintenance_cost = { gold = skirmisher_low_maint_cost }
+ high_maintenance_cost = { gold = skirmisher_high_maint_cost }
+ provision_cost = 3
+ stack = 100
+ ai_quality = { value = 80 }
+ icon = pni_saudeleur_warriors
+}

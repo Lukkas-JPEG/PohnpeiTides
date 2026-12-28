@@ -1,0 +1,5 @@
+﻿pni_nan_madol_01_district = {
+ primary_building = pni_nan_madol_01
+ background = { reference = "gfx/interface/illustrations/decisions/decision_realm.dds" }
+ type = great_district
+}

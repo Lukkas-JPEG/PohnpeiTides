@@ -1,0 +1,31 @@
+﻿# Root is the army owner. Track individual armies so a second army on land
+# cannot trigger the bonus while the raiders are sailing.
+on_army_enter_province = { on_actions = { pni_reef_landing } }
+pni_reef_landing = {
+ trigger = {
+  exists = scope:army
+  OR = {
+   is_target_in_variable_list = { name = pni_rafts_at_sea target = scope:army }
+   scope:army = {
+    location = { is_sea_province = yes }
+    any_army_maa_regiment = { is_maa_type = pni_outrigger_raiders }
+   }
+  }
+ }
+ effect = {
+  if = {
+   limit = { scope:army.location = { is_sea_province = yes } }
+   if = {
+    limit = { NOT = { is_target_in_variable_list = { name = pni_rafts_at_sea target = scope:army } } }
+    add_to_variable_list = { name = pni_rafts_at_sea target = scope:army }
+   }
+  }
+  else = {
+   remove_list_variable = { name = pni_rafts_at_sea target = scope:army }
+   if = {
+    limit = { scope:army = { any_army_maa_regiment = { is_maa_type = pni_outrigger_raiders } } }
+    add_character_modifier = { modifier = pni_reef_assault days = 30 }
+   }
+  }
+ }
+}

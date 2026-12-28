@@ -1,0 +1,108 @@
+﻿k_pni_micronesia = {
+ color = { 21 142 168 }
+ capital = c_pni_madolenihmw
+ d_pni_belau = {
+  color = { 71 201 154 }
+  capital = c_pni_babeldaob
+  c_pni_babeldaob = {
+   color = { 72 206 171 }
+   b_pni_melekeok = { province = 13475 color = { 72 206 171 } }
+   b_pni_ngarchelong = { province = 13476 color = { 74 211 189 } }
+  }
+  c_pni_koror = {
+   color = { 74 211 189 }
+   b_pni_oreor = { province = 13477 color = { 74 211 189 } }
+   b_pni_peleliu = { province = 13478 color = { 75 215 208 } }
+  }
+ }
+ d_pni_western_carolines = {
+  color = { 71 88 201 }
+  capital = c_pni_yap
+  c_pni_yap = {
+   color = { 72 77 206 }
+   b_pni_colonia = { province = 13479 color = { 72 77 206 } }
+   b_pni_gagil = { province = 13480 color = { 83 74 211 } }
+  }
+  c_pni_ulithi = {
+   color = { 83 74 211 }
+   b_pni_mogmog = { province = 13481 color = { 83 74 211 } }
+  }
+ }
+ d_pni_marianas = {
+  color = { 201 71 190 }
+  capital = c_pni_guam
+  c_pni_guam = {
+   color = { 206 72 181 }
+   b_pni_hagatna = { province = 13482 color = { 206 72 181 } }
+   b_pni_yigo = { province = 13483 color = { 211 74 171 } }
+  }
+  c_pni_rota = {
+   color = { 211 74 171 }
+   b_pni_songsong = { province = 13484 color = { 211 74 171 } }
+  }
+  c_pni_saipan = {
+   color = { 215 75 160 }
+   b_pni_garapan = { province = 13485 color = { 215 75 160 } }
+   b_pni_tinian = { province = 13486 color = { 220 77 149 } }
+  }
+ }
+ d_pni_chuuk = {
+  color = { 201 111 71 }
+  capital = c_pni_chuuk
+  c_pni_chuuk = {
+   color = { 206 128 72 }
+   b_pni_weno = { province = 13487 color = { 206 128 72 } }
+   b_pni_tonoas = { province = 13488 color = { 211 144 74 } }
+   b_pni_tol = { province = 13489 color = { 215 162 75 } }
+  }
+  c_pni_mortlocks = {
+   color = { 211 144 74 }
+   b_pni_satawan = { province = 13490 color = { 211 144 74 } }
+  }
+ }
+ d_pni_pohnpei = {
+  color = { 131 201 71 }
+  capital = c_pni_madolenihmw
+  c_pni_madolenihmw = {
+   color = { 121 206 72 }
+   b_pni_nan_madol = { province = 13491 color = { 121 206 72 } }
+   b_pni_temwen = { province = 13492 color = { 109 211 74 } }
+  }
+  c_pni_sokehs = {
+   color = { 109 211 74 }
+   b_pni_pohnpei = { province = 13493 color = { 109 211 74 } }
+   b_pni_nett = { province = 13494 color = { 97 215 75 } }
+  }
+  c_pni_salapwuk = {
+   color = { 97 215 75 }
+   b_pni_salapwuk = { province = 13495 color = { 97 215 75 } }
+  }
+  c_pni_wene = {
+   color = { 85 220 77 }
+   b_pni_wene = { province = 13496 color = { 85 220 77 } }
+  }
+ }
+ d_pni_kosrae = {
+  color = { 71 201 170 }
+  capital = c_pni_kosrae
+  c_pni_kosrae = {
+   color = { 72 206 188 }
+   b_pni_leluh = { province = 13497 color = { 72 206 188 } }
+   b_pni_utwe = { province = 13498 color = { 74 211 206 } }
+  }
+ }
+ d_pni_marshall_islands = {
+  color = { 71 73 201 }
+  capital = c_pni_ralik
+  c_pni_ralik = {
+   color = { 84 72 206 }
+   b_pni_kwajalein = { province = 13499 color = { 84 72 206 } }
+   b_pni_jaluit = { province = 13500 color = { 99 74 211 } }
+  }
+  c_pni_ratak = {
+   color = { 99 74 211 }
+   b_pni_majuro = { province = 13501 color = { 99 74 211 } }
+   b_pni_arno = { province = 13502 color = { 116 75 215 } }
+  }
+ }
+}

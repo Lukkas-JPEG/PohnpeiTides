@@ -1,0 +1,1056 @@
+﻿pni_babeldaob_867 = {
+ name = "Pni_map_pni_babeldaob_867"
+ dynasty = pni_line_babeldaob
+ culture = pni_palauan
+ rite = pni_sapw
+
+ trait = education_martial_2
+ 829.4.5 = { birth = yes }
+ 867.1.1 = { capital = c_pni_babeldaob }
+ 898.8.12 = { death = yes }
+}
+pni_babeldaob_867_son = {
+ name = "Pni_map_pni_babeldaob_867_son"
+ dynasty = pni_line_babeldaob
+ culture = pni_palauan
+ rite = pni_sapw
+ father = pni_babeldaob_867
+ trait = education_stewardship_2
+ 849.4.5 = { birth = yes }
+ 867.1.1 = { employer = pni_babeldaob_867 }
+ 918.8.12 = { death = yes }
+}
+pni_babeldaob_1066 = {
+ name = "Pni_map_pni_babeldaob_1066"
+ dynasty = pni_line_babeldaob
+ culture = pni_palauan
+ rite = pni_sapw
+
+ trait = education_stewardship_2
+ 1027.4.5 = { birth = yes }
+ 1066.9.15 = { capital = c_pni_babeldaob }
+ 1096.8.12 = { death = yes }
+}
+pni_babeldaob_1066_son = {
+ name = "Pni_map_pni_babeldaob_1066_son"
+ dynasty = pni_line_babeldaob
+ culture = pni_palauan
+ rite = pni_sapw
+ father = pni_babeldaob_1066
+ trait = education_diplomacy_2
+ 1047.4.5 = { birth = yes }
+ 1066.9.15 = { employer = pni_babeldaob_1066 }
+ 1116.8.12 = { death = yes }
+}
+pni_babeldaob_1178 = {
+ name = "Pni_map_pni_babeldaob_1178"
+ dynasty = pni_line_babeldaob
+ culture = pni_palauan
+ rite = pni_sapw
+
+ trait = education_diplomacy_2
+ 1138.4.5 = { birth = yes }
+ 1178.10.1 = { capital = c_pni_babeldaob }
+ 1207.8.12 = { death = yes }
+}
+pni_babeldaob_1178_son = {
+ name = "Pni_map_pni_babeldaob_1178_son"
+ dynasty = pni_line_babeldaob
+ culture = pni_palauan
+ rite = pni_sapw
+ father = pni_babeldaob_1178
+ trait = education_martial_2
+ 1158.4.5 = { birth = yes }
+ 1178.10.1 = { employer = pni_babeldaob_1178 }
+ 1227.8.12 = { death = yes }
+}
+pni_koror_867 = {
+ name = "Pni_map_pni_koror_867"
+ dynasty = pni_line_koror
+ culture = pni_palauan
+ rite = pni_sapw
+
+ trait = education_stewardship_2
+ 824.4.5 = { birth = yes }
+ 867.1.1 = { capital = c_pni_koror }
+ 893.8.12 = { death = yes }
+}
+pni_koror_867_son = {
+ name = "Pni_map_pni_koror_867_son"
+ dynasty = pni_line_koror
+ culture = pni_palauan
+ rite = pni_sapw
+ father = pni_koror_867
+ trait = education_diplomacy_2
+ 844.4.5 = { birth = yes }
+ 867.1.1 = { employer = pni_koror_867 }
+ 913.8.12 = { death = yes }
+}
+pni_koror_1066 = {
+ name = "Pni_map_pni_koror_1066"
+ dynasty = pni_line_koror
+ culture = pni_palauan
+ rite = pni_sapw
+
+ trait = education_diplomacy_2
+ 1022.4.5 = { birth = yes }
+ 1066.9.15 = { capital = c_pni_koror }
+ 1091.8.12 = { death = yes }
+}
+pni_koror_1066_son = {
+ name = "Pni_map_pni_koror_1066_son"
+ dynasty = pni_line_koror
+ culture = pni_palauan
+ rite = pni_sapw
+ father = pni_koror_1066
+ trait = education_martial_2
+ 1042.4.5 = { birth = yes }
+ 1066.9.15 = { employer = pni_koror_1066 }
+ 1111.8.12 = { death = yes }
+}
+pni_koror_1178 = {
+ name = "Pni_map_pni_koror_1178"
+ dynasty = pni_line_koror
+ culture = pni_palauan
+ rite = pni_sapw
+
+ trait = education_martial_2
+ 1133.4.5 = { birth = yes }
+ 1178.10.1 = { capital = c_pni_koror }
+ 1202.8.12 = { death = yes }
+}
+pni_koror_1178_son = {
+ name = "Pni_map_pni_koror_1178_son"
+ dynasty = pni_line_koror
+ culture = pni_palauan
+ rite = pni_sapw
+ father = pni_koror_1178
+ trait = education_stewardship_2
+ 1153.4.5 = { birth = yes }
+ 1178.10.1 = { employer = pni_koror_1178 }
+ 1222.8.12 = { death = yes }
+}
+pni_yap_867 = {
+ name = "Pni_map_pni_yap_867"
+ dynasty = pni_line_yap
+ culture = pni_yapese
+ rite = pni_sapw
+
+ trait = education_stewardship_2
+ 826.4.5 = { birth = yes }
+ 867.1.1 = { capital = c_pni_yap }
+ 895.8.12 = { death = yes }
+}
+pni_yap_867_son = {
+ name = "Pni_map_pni_yap_867_son"
+ dynasty = pni_line_yap
+ culture = pni_yapese
+ rite = pni_sapw
+ father = pni_yap_867
+ trait = education_diplomacy_2
+ 846.4.5 = { birth = yes }
+ 867.1.1 = { employer = pni_yap_867 }
+ 915.8.12 = { death = yes }
+}
+pni_yap_1066 = {
+ name = "Pni_map_pni_yap_1066"
+ dynasty = pni_line_yap
+ culture = pni_yapese
+ rite = pni_sapw
+
+ trait = education_diplomacy_2
+ 1024.4.5 = { birth = yes }
+ 1066.9.15 = { capital = c_pni_yap }
+ 1093.8.12 = { death = yes }
+}
+pni_yap_1066_son = {
+ name = "Pni_map_pni_yap_1066_son"
+ dynasty = pni_line_yap
+ culture = pni_yapese
+ rite = pni_sapw
+ father = pni_yap_1066
+ trait = education_martial_2
+ 1044.4.5 = { birth = yes }
+ 1066.9.15 = { employer = pni_yap_1066 }
+ 1113.8.12 = { death = yes }
+}
+pni_yap_1178 = {
+ name = "Pni_map_pni_yap_1178"
+ dynasty = pni_line_yap
+ culture = pni_yapese
+ rite = pni_sapw
+
+ trait = education_martial_2
+ 1135.4.5 = { birth = yes }
+ 1178.10.1 = { capital = c_pni_yap }
+ 1204.8.12 = { death = yes }
+}
+pni_yap_1178_son = {
+ name = "Pni_map_pni_yap_1178_son"
+ dynasty = pni_line_yap
+ culture = pni_yapese
+ rite = pni_sapw
+ father = pni_yap_1178
+ trait = education_stewardship_2
+ 1155.4.5 = { birth = yes }
+ 1178.10.1 = { employer = pni_yap_1178 }
+ 1224.8.12 = { death = yes }
+}
+pni_ulithi_867 = {
+ name = "Pni_map_pni_ulithi_867"
+ dynasty = pni_line_ulithi
+ culture = pni_yapese
+ rite = pni_sapw
+
+ trait = education_diplomacy_2
+ 821.4.5 = { birth = yes }
+ 867.1.1 = { capital = c_pni_ulithi }
+ 890.8.12 = { death = yes }
+}
+pni_ulithi_867_son = {
+ name = "Pni_map_pni_ulithi_867_son"
+ dynasty = pni_line_ulithi
+ culture = pni_yapese
+ rite = pni_sapw
+ father = pni_ulithi_867
+ trait = education_martial_2
+ 841.4.5 = { birth = yes }
+ 867.1.1 = { employer = pni_ulithi_867 }
+ 910.8.12 = { death = yes }
+}
+pni_ulithi_1066 = {
+ name = "Pni_map_pni_ulithi_1066"
+ dynasty = pni_line_ulithi
+ culture = pni_yapese
+ rite = pni_sapw
+
+ trait = education_martial_2
+ 1028.4.5 = { birth = yes }
+ 1066.9.15 = { capital = c_pni_ulithi }
+ 1097.8.12 = { death = yes }
+}
+pni_ulithi_1066_son = {
+ name = "Pni_map_pni_ulithi_1066_son"
+ dynasty = pni_line_ulithi
+ culture = pni_yapese
+ rite = pni_sapw
+ father = pni_ulithi_1066
+ trait = education_stewardship_2
+ 1048.4.5 = { birth = yes }
+ 1066.9.15 = { employer = pni_ulithi_1066 }
+ 1117.8.12 = { death = yes }
+}
+pni_ulithi_1178 = {
+ name = "Pni_map_pni_ulithi_1178"
+ dynasty = pni_line_ulithi
+ culture = pni_yapese
+ rite = pni_sapw
+
+ trait = education_stewardship_2
+ 1139.4.5 = { birth = yes }
+ 1178.10.1 = { capital = c_pni_ulithi }
+ 1208.8.12 = { death = yes }
+}
+pni_ulithi_1178_son = {
+ name = "Pni_map_pni_ulithi_1178_son"
+ dynasty = pni_line_ulithi
+ culture = pni_yapese
+ rite = pni_sapw
+ father = pni_ulithi_1178
+ trait = education_diplomacy_2
+ 1159.4.5 = { birth = yes }
+ 1178.10.1 = { employer = pni_ulithi_1178 }
+ 1228.8.12 = { death = yes }
+}
+pni_guam_867 = {
+ name = "Pni_map_pni_guam_867"
+ dynasty = pni_line_guam
+ culture = pni_chamorro
+ rite = pni_sapw
+
+ trait = education_diplomacy_2
+ 823.4.5 = { birth = yes }
+ 867.1.1 = { capital = c_pni_guam }
+ 892.8.12 = { death = yes }
+}
+pni_guam_867_son = {
+ name = "Pni_map_pni_guam_867_son"
+ dynasty = pni_line_guam
+ culture = pni_chamorro
+ rite = pni_sapw
+ father = pni_guam_867
+ trait = education_martial_2
+ 843.4.5 = { birth = yes }
+ 867.1.1 = { employer = pni_guam_867 }
+ 912.8.12 = { death = yes }
+}
+pni_guam_1066 = {
+ name = "Pni_map_pni_guam_1066"
+ dynasty = pni_line_guam
+ culture = pni_chamorro
+ rite = pni_sapw
+
+ trait = education_martial_2
+ 1021.4.5 = { birth = yes }
+ 1066.9.15 = { capital = c_pni_guam }
+ 1090.8.12 = { death = yes }
+}
+pni_guam_1066_son = {
+ name = "Pni_map_pni_guam_1066_son"
+ dynasty = pni_line_guam
+ culture = pni_chamorro
+ rite = pni_sapw
+ father = pni_guam_1066
+ trait = education_stewardship_2
+ 1041.4.5 = { birth = yes }
+ 1066.9.15 = { employer = pni_guam_1066 }
+ 1110.8.12 = { death = yes }
+}
+pni_guam_1178 = {
+ name = "Pni_map_pni_guam_1178"
+ dynasty = pni_line_guam
+ culture = pni_chamorro
+ rite = pni_sapw
+
+ trait = education_stewardship_2
+ 1132.4.5 = { birth = yes }
+ 1178.10.1 = { capital = c_pni_guam }
+ 1201.8.12 = { death = yes }
+}
+pni_guam_1178_son = {
+ name = "Pni_map_pni_guam_1178_son"
+ dynasty = pni_line_guam
+ culture = pni_chamorro
+ rite = pni_sapw
+ father = pni_guam_1178
+ trait = education_diplomacy_2
+ 1152.4.5 = { birth = yes }
+ 1178.10.1 = { employer = pni_guam_1178 }
+ 1221.8.12 = { death = yes }
+}
+pni_rota_867 = {
+ name = "Pni_map_pni_rota_867"
+ dynasty = pni_line_rota
+ culture = pni_chamorro
+ rite = pni_sapw
+
+ trait = education_martial_2
+ 827.4.5 = { birth = yes }
+ 867.1.1 = { capital = c_pni_rota }
+ 896.8.12 = { death = yes }
+}
+pni_rota_867_son = {
+ name = "Pni_map_pni_rota_867_son"
+ dynasty = pni_line_rota
+ culture = pni_chamorro
+ rite = pni_sapw
+ father = pni_rota_867
+ trait = education_stewardship_2
+ 847.4.5 = { birth = yes }
+ 867.1.1 = { employer = pni_rota_867 }
+ 916.8.12 = { death = yes }
+}
+pni_rota_1066 = {
+ name = "Pni_map_pni_rota_1066"
+ dynasty = pni_line_rota
+ culture = pni_chamorro
+ rite = pni_sapw
+
+ trait = education_stewardship_2
+ 1025.4.5 = { birth = yes }
+ 1066.9.15 = { capital = c_pni_rota }
+ 1094.8.12 = { death = yes }
+}
+pni_rota_1066_son = {
+ name = "Pni_map_pni_rota_1066_son"
+ dynasty = pni_line_rota
+ culture = pni_chamorro
+ rite = pni_sapw
+ father = pni_rota_1066
+ trait = education_diplomacy_2
+ 1045.4.5 = { birth = yes }
+ 1066.9.15 = { employer = pni_rota_1066 }
+ 1114.8.12 = { death = yes }
+}
+pni_rota_1178 = {
+ name = "Pni_map_pni_rota_1178"
+ dynasty = pni_line_rota
+ culture = pni_chamorro
+ rite = pni_sapw
+
+ trait = education_diplomacy_2
+ 1136.4.5 = { birth = yes }
+ 1178.10.1 = { capital = c_pni_rota }
+ 1205.8.12 = { death = yes }
+}
+pni_rota_1178_son = {
+ name = "Pni_map_pni_rota_1178_son"
+ dynasty = pni_line_rota
+ culture = pni_chamorro
+ rite = pni_sapw
+ father = pni_rota_1178
+ trait = education_martial_2
+ 1156.4.5 = { birth = yes }
+ 1178.10.1 = { employer = pni_rota_1178 }
+ 1225.8.12 = { death = yes }
+}
+pni_saipan_867 = {
+ name = "Pni_map_pni_saipan_867"
+ dynasty = pni_line_saipan
+ culture = pni_chamorro
+ rite = pni_sapw
+
+ trait = education_stewardship_2
+ 822.4.5 = { birth = yes }
+ 867.1.1 = { capital = c_pni_saipan }
+ 891.8.12 = { death = yes }
+}
+pni_saipan_867_son = {
+ name = "Pni_map_pni_saipan_867_son"
+ dynasty = pni_line_saipan
+ culture = pni_chamorro
+ rite = pni_sapw
+ father = pni_saipan_867
+ trait = education_diplomacy_2
+ 842.4.5 = { birth = yes }
+ 867.1.1 = { employer = pni_saipan_867 }
+ 911.8.12 = { death = yes }
+}
+pni_saipan_1066 = {
+ name = "Pni_map_pni_saipan_1066"
+ dynasty = pni_line_saipan
+ culture = pni_chamorro
+ rite = pni_sapw
+
+ trait = education_diplomacy_2
+ 1020.4.5 = { birth = yes }
+ 1066.9.15 = { capital = c_pni_saipan }
+ 1089.8.12 = { death = yes }
+}
+pni_saipan_1066_son = {
+ name = "Pni_map_pni_saipan_1066_son"
+ dynasty = pni_line_saipan
+ culture = pni_chamorro
+ rite = pni_sapw
+ father = pni_saipan_1066
+ trait = education_martial_2
+ 1040.4.5 = { birth = yes }
+ 1066.9.15 = { employer = pni_saipan_1066 }
+ 1109.8.12 = { death = yes }
+}
+pni_saipan_1178 = {
+ name = "Pni_map_pni_saipan_1178"
+ dynasty = pni_line_saipan
+ culture = pni_chamorro
+ rite = pni_sapw
+
+ trait = education_martial_2
+ 1140.4.5 = { birth = yes }
+ 1178.10.1 = { capital = c_pni_saipan }
+ 1209.8.12 = { death = yes }
+}
+pni_saipan_1178_son = {
+ name = "Pni_map_pni_saipan_1178_son"
+ dynasty = pni_line_saipan
+ culture = pni_chamorro
+ rite = pni_sapw
+ father = pni_saipan_1178
+ trait = education_stewardship_2
+ 1160.4.5 = { birth = yes }
+ 1178.10.1 = { employer = pni_saipan_1178 }
+ 1229.8.12 = { death = yes }
+}
+pni_chuuk_867 = {
+ name = "Pni_map_pni_chuuk_867"
+ dynasty = pni_line_chuuk
+ culture = pni_chuukese
+ rite = pni_sapw
+
+ trait = education_martial_2
+ 829.4.5 = { birth = yes }
+ 867.1.1 = { capital = c_pni_chuuk }
+ 898.8.12 = { death = yes }
+}
+pni_chuuk_867_son = {
+ name = "Pni_map_pni_chuuk_867_son"
+ dynasty = pni_line_chuuk
+ culture = pni_chuukese
+ rite = pni_sapw
+ father = pni_chuuk_867
+ trait = education_stewardship_2
+ 849.4.5 = { birth = yes }
+ 867.1.1 = { employer = pni_chuuk_867 }
+ 918.8.12 = { death = yes }
+}
+pni_chuuk_1066 = {
+ name = "Pni_map_pni_chuuk_1066"
+ dynasty = pni_line_chuuk
+ culture = pni_chuukese
+ rite = pni_sapw
+
+ trait = education_stewardship_2
+ 1027.4.5 = { birth = yes }
+ 1066.9.15 = { capital = c_pni_chuuk }
+ 1096.8.12 = { death = yes }
+}
+pni_chuuk_1066_son = {
+ name = "Pni_map_pni_chuuk_1066_son"
+ dynasty = pni_line_chuuk
+ culture = pni_chuukese
+ rite = pni_sapw
+ father = pni_chuuk_1066
+ trait = education_diplomacy_2
+ 1047.4.5 = { birth = yes }
+ 1066.9.15 = { employer = pni_chuuk_1066 }
+ 1116.8.12 = { death = yes }
+}
+pni_chuuk_1178 = {
+ name = "Pni_map_pni_chuuk_1178"
+ dynasty = pni_line_chuuk
+ culture = pni_chuukese
+ rite = pni_sapw
+
+ trait = education_diplomacy_2
+ 1138.4.5 = { birth = yes }
+ 1178.10.1 = { capital = c_pni_chuuk }
+ 1207.8.12 = { death = yes }
+}
+pni_chuuk_1178_son = {
+ name = "Pni_map_pni_chuuk_1178_son"
+ dynasty = pni_line_chuuk
+ culture = pni_chuukese
+ rite = pni_sapw
+ father = pni_chuuk_1178
+ trait = education_martial_2
+ 1158.4.5 = { birth = yes }
+ 1178.10.1 = { employer = pni_chuuk_1178 }
+ 1227.8.12 = { death = yes }
+}
+pni_mortlocks_867 = {
+ name = "Pni_map_pni_mortlocks_867"
+ dynasty = pni_line_mortlocks
+ culture = pni_chuukese
+ rite = pni_sapw
+
+ trait = education_stewardship_2
+ 824.4.5 = { birth = yes }
+ 867.1.1 = { capital = c_pni_mortlocks }
+ 893.8.12 = { death = yes }
+}
+pni_mortlocks_867_son = {
+ name = "Pni_map_pni_mortlocks_867_son"
+ dynasty = pni_line_mortlocks
+ culture = pni_chuukese
+ rite = pni_sapw
+ father = pni_mortlocks_867
+ trait = education_diplomacy_2
+ 844.4.5 = { birth = yes }
+ 867.1.1 = { employer = pni_mortlocks_867 }
+ 913.8.12 = { death = yes }
+}
+pni_mortlocks_1066 = {
+ name = "Pni_map_pni_mortlocks_1066"
+ dynasty = pni_line_mortlocks
+ culture = pni_chuukese
+ rite = pni_sapw
+
+ trait = education_diplomacy_2
+ 1022.4.5 = { birth = yes }
+ 1066.9.15 = { capital = c_pni_mortlocks }
+ 1091.8.12 = { death = yes }
+}
+pni_mortlocks_1066_son = {
+ name = "Pni_map_pni_mortlocks_1066_son"
+ dynasty = pni_line_mortlocks
+ culture = pni_chuukese
+ rite = pni_sapw
+ father = pni_mortlocks_1066
+ trait = education_martial_2
+ 1042.4.5 = { birth = yes }
+ 1066.9.15 = { employer = pni_mortlocks_1066 }
+ 1111.8.12 = { death = yes }
+}
+pni_mortlocks_1178 = {
+ name = "Pni_map_pni_mortlocks_1178"
+ dynasty = pni_line_mortlocks
+ culture = pni_chuukese
+ rite = pni_sapw
+
+ trait = education_martial_2
+ 1133.4.5 = { birth = yes }
+ 1178.10.1 = { capital = c_pni_mortlocks }
+ 1202.8.12 = { death = yes }
+}
+pni_mortlocks_1178_son = {
+ name = "Pni_map_pni_mortlocks_1178_son"
+ dynasty = pni_line_mortlocks
+ culture = pni_chuukese
+ rite = pni_sapw
+ father = pni_mortlocks_1178
+ trait = education_stewardship_2
+ 1153.4.5 = { birth = yes }
+ 1178.10.1 = { employer = pni_mortlocks_1178 }
+ 1222.8.12 = { death = yes }
+}
+pni_madolenihmw_867 = {
+ name = "Pni_map_pni_madolenihmw_867"
+ dynasty = pni_line_madolenihmw
+ culture = pni_pohnpeian
+ rite = pni_sapw
+
+ trait = education_stewardship_2
+ 826.4.5 = { birth = yes }
+ 867.1.1 = { capital = c_pni_madolenihmw }
+ 895.8.12 = { death = yes }
+}
+pni_madolenihmw_867_son = {
+ name = "Pni_map_pni_madolenihmw_867_son"
+ dynasty = pni_line_madolenihmw
+ culture = pni_pohnpeian
+ rite = pni_sapw
+ father = pni_madolenihmw_867
+ trait = education_diplomacy_2
+ 846.4.5 = { birth = yes }
+ 867.1.1 = { employer = pni_madolenihmw_867 }
+ 915.8.12 = { death = yes }
+}
+pni_madolenihmw_1066 = {
+ name = "Pni_map_pni_madolenihmw_1066"
+ dynasty = pni_saudeleur
+ culture = pni_pohnpeian
+ rite = pni_sapw
+
+ trait = education_diplomacy_2
+ 1024.4.5 = { birth = yes }
+ 1066.9.15 = { capital = c_pni_madolenihmw }
+ 1093.8.12 = { death = yes }
+}
+pni_madolenihmw_1066_son = {
+ name = "Pni_map_pni_madolenihmw_1066_son"
+ dynasty = pni_saudeleur
+ culture = pni_pohnpeian
+ rite = pni_sapw
+ father = pni_madolenihmw_1066
+ trait = education_martial_2
+ 1044.4.5 = { birth = yes }
+ 1066.9.15 = { employer = pni_madolenihmw_1066 }
+ 1113.8.12 = { death = yes }
+}
+pni_madolenihmw_1178 = {
+ name = "Pni_map_pni_madolenihmw_1178"
+ dynasty = pni_saudeleur
+ culture = pni_pohnpeian
+ rite = pni_sapw
+
+ trait = education_martial_2
+ 1135.4.5 = { birth = yes }
+ 1178.10.1 = { capital = c_pni_madolenihmw }
+ 1204.8.12 = { death = yes }
+}
+pni_madolenihmw_1178_son = {
+ name = "Pni_map_pni_madolenihmw_1178_son"
+ dynasty = pni_saudeleur
+ culture = pni_pohnpeian
+ rite = pni_sapw
+ father = pni_madolenihmw_1178
+ trait = education_stewardship_2
+ 1155.4.5 = { birth = yes }
+ 1178.10.1 = { employer = pni_madolenihmw_1178 }
+ 1224.8.12 = { death = yes }
+}
+pni_sokehs_867 = {
+ name = "Pni_map_pni_sokehs_867"
+ dynasty = pni_line_sokehs
+ culture = pni_pohnpeian
+ rite = pni_sapw
+
+ trait = education_diplomacy_2
+ 821.4.5 = { birth = yes }
+ 867.1.1 = { capital = c_pni_sokehs }
+ 890.8.12 = { death = yes }
+}
+pni_sokehs_867_son = {
+ name = "Pni_map_pni_sokehs_867_son"
+ dynasty = pni_line_sokehs
+ culture = pni_pohnpeian
+ rite = pni_sapw
+ father = pni_sokehs_867
+ trait = education_martial_2
+ 841.4.5 = { birth = yes }
+ 867.1.1 = { employer = pni_sokehs_867 }
+ 910.8.12 = { death = yes }
+}
+pni_sokehs_1066 = {
+ name = "Pni_map_pni_sokehs_1066"
+ dynasty = pni_line_sokehs
+ culture = pni_pohnpeian
+ rite = pni_sapw
+
+ trait = education_martial_2
+ 1028.4.5 = { birth = yes }
+ 1066.9.15 = { capital = c_pni_sokehs }
+ 1097.8.12 = { death = yes }
+}
+pni_sokehs_1066_son = {
+ name = "Pni_map_pni_sokehs_1066_son"
+ dynasty = pni_line_sokehs
+ culture = pni_pohnpeian
+ rite = pni_sapw
+ father = pni_sokehs_1066
+ trait = education_stewardship_2
+ 1048.4.5 = { birth = yes }
+ 1066.9.15 = { employer = pni_sokehs_1066 }
+ 1117.8.12 = { death = yes }
+}
+pni_sokehs_1178 = {
+ name = "Pni_map_pni_sokehs_1178"
+ dynasty = pni_line_sokehs
+ culture = pni_pohnpeian
+ rite = pni_sapw
+
+ trait = education_stewardship_2
+ 1139.4.5 = { birth = yes }
+ 1178.10.1 = { capital = c_pni_sokehs }
+ 1208.8.12 = { death = yes }
+}
+pni_sokehs_1178_son = {
+ name = "Pni_map_pni_sokehs_1178_son"
+ dynasty = pni_line_sokehs
+ culture = pni_pohnpeian
+ rite = pni_sapw
+ father = pni_sokehs_1178
+ trait = education_diplomacy_2
+ 1159.4.5 = { birth = yes }
+ 1178.10.1 = { employer = pni_sokehs_1178 }
+ 1228.8.12 = { death = yes }
+}
+pni_salapwuk_867 = {
+ name = "Pni_map_pni_salapwuk_867"
+ dynasty = pni_line_salapwuk
+ culture = pni_pohnpeian
+ rite = pni_sapw
+
+ trait = education_martial_2
+ 825.4.5 = { birth = yes }
+ 867.1.1 = { capital = c_pni_salapwuk }
+ 894.8.12 = { death = yes }
+}
+pni_salapwuk_867_son = {
+ name = "Pni_map_pni_salapwuk_867_son"
+ dynasty = pni_line_salapwuk
+ culture = pni_pohnpeian
+ rite = pni_sapw
+ father = pni_salapwuk_867
+ trait = education_stewardship_2
+ 845.4.5 = { birth = yes }
+ 867.1.1 = { employer = pni_salapwuk_867 }
+ 914.8.12 = { death = yes }
+}
+pni_salapwuk_1066 = {
+ name = "Pni_map_pni_salapwuk_1066"
+ dynasty = pni_line_salapwuk
+ culture = pni_pohnpeian
+ rite = pni_sapw
+
+ trait = education_stewardship_2
+ 1023.4.5 = { birth = yes }
+ 1066.9.15 = { capital = c_pni_salapwuk }
+ 1092.8.12 = { death = yes }
+}
+pni_salapwuk_1066_son = {
+ name = "Pni_map_pni_salapwuk_1066_son"
+ dynasty = pni_line_salapwuk
+ culture = pni_pohnpeian
+ rite = pni_sapw
+ father = pni_salapwuk_1066
+ trait = education_diplomacy_2
+ 1043.4.5 = { birth = yes }
+ 1066.9.15 = { employer = pni_salapwuk_1066 }
+ 1112.8.12 = { death = yes }
+}
+pni_salapwuk_1178 = {
+ name = "Pni_map_pni_salapwuk_1178"
+ dynasty = pni_line_salapwuk
+ culture = pni_pohnpeian
+ rite = pni_sapw
+
+ trait = education_diplomacy_2
+ 1134.4.5 = { birth = yes }
+ 1178.10.1 = { capital = c_pni_salapwuk }
+ 1203.8.12 = { death = yes }
+}
+pni_salapwuk_1178_son = {
+ name = "Pni_map_pni_salapwuk_1178_son"
+ dynasty = pni_line_salapwuk
+ culture = pni_pohnpeian
+ rite = pni_sapw
+ father = pni_salapwuk_1178
+ trait = education_martial_2
+ 1154.4.5 = { birth = yes }
+ 1178.10.1 = { employer = pni_salapwuk_1178 }
+ 1223.8.12 = { death = yes }
+}
+pni_wene_867 = {
+ name = "Pni_map_pni_wene_867"
+ dynasty = pni_line_wene
+ culture = pni_pohnpeian
+ rite = pni_sapw
+
+ trait = education_stewardship_2
+ 829.4.5 = { birth = yes }
+ 867.1.1 = { capital = c_pni_wene }
+ 898.8.12 = { death = yes }
+}
+pni_wene_867_son = {
+ name = "Pni_map_pni_wene_867_son"
+ dynasty = pni_line_wene
+ culture = pni_pohnpeian
+ rite = pni_sapw
+ father = pni_wene_867
+ trait = education_diplomacy_2
+ 849.4.5 = { birth = yes }
+ 867.1.1 = { employer = pni_wene_867 }
+ 918.8.12 = { death = yes }
+}
+pni_wene_1066 = {
+ name = "Pni_map_pni_wene_1066"
+ dynasty = pni_line_wene
+ culture = pni_pohnpeian
+ rite = pni_sapw
+
+ trait = education_diplomacy_2
+ 1027.4.5 = { birth = yes }
+ 1066.9.15 = { capital = c_pni_wene }
+ 1096.8.12 = { death = yes }
+}
+pni_wene_1066_son = {
+ name = "Pni_map_pni_wene_1066_son"
+ dynasty = pni_line_wene
+ culture = pni_pohnpeian
+ rite = pni_sapw
+ father = pni_wene_1066
+ trait = education_martial_2
+ 1047.4.5 = { birth = yes }
+ 1066.9.15 = { employer = pni_wene_1066 }
+ 1116.8.12 = { death = yes }
+}
+pni_wene_1178 = {
+ name = "Pni_map_pni_wene_1178"
+ dynasty = pni_line_wene
+ culture = pni_pohnpeian
+ rite = pni_sapw
+
+ trait = education_martial_2
+ 1138.4.5 = { birth = yes }
+ 1178.10.1 = { capital = c_pni_wene }
+ 1207.8.12 = { death = yes }
+}
+pni_wene_1178_son = {
+ name = "Pni_map_pni_wene_1178_son"
+ dynasty = pni_line_wene
+ culture = pni_pohnpeian
+ rite = pni_sapw
+ father = pni_wene_1178
+ trait = education_stewardship_2
+ 1158.4.5 = { birth = yes }
+ 1178.10.1 = { employer = pni_wene_1178 }
+ 1227.8.12 = { death = yes }
+}
+pni_kosrae_867 = {
+ name = "Pni_map_pni_kosrae_867"
+ dynasty = pni_line_kosrae
+ culture = pni_kosraean
+ rite = pni_sapw
+
+ trait = education_diplomacy_2
+ 823.4.5 = { birth = yes }
+ 867.1.1 = { capital = c_pni_kosrae }
+ 892.8.12 = { death = yes }
+}
+pni_kosrae_867_son = {
+ name = "Pni_map_pni_kosrae_867_son"
+ dynasty = pni_line_kosrae
+ culture = pni_kosraean
+ rite = pni_sapw
+ father = pni_kosrae_867
+ trait = education_martial_2
+ 843.4.5 = { birth = yes }
+ 867.1.1 = { employer = pni_kosrae_867 }
+ 912.8.12 = { death = yes }
+}
+pni_kosrae_1066 = {
+ name = "Pni_map_pni_kosrae_1066"
+ dynasty = pni_line_kosrae
+ culture = pni_kosraean
+ rite = pni_sapw
+
+ trait = education_martial_2
+ 1021.4.5 = { birth = yes }
+ 1066.9.15 = { capital = c_pni_kosrae }
+ 1090.8.12 = { death = yes }
+}
+pni_kosrae_1066_son = {
+ name = "Pni_map_pni_kosrae_1066_son"
+ dynasty = pni_line_kosrae
+ culture = pni_kosraean
+ rite = pni_sapw
+ father = pni_kosrae_1066
+ trait = education_stewardship_2
+ 1041.4.5 = { birth = yes }
+ 1066.9.15 = { employer = pni_kosrae_1066 }
+ 1110.8.12 = { death = yes }
+}
+pni_kosrae_1178 = {
+ name = "Pni_map_pni_kosrae_1178"
+ dynasty = pni_line_kosrae
+ culture = pni_kosraean
+ rite = pni_sapw
+
+ trait = education_stewardship_2
+ 1132.4.5 = { birth = yes }
+ 1178.10.1 = { capital = c_pni_kosrae }
+ 1201.8.12 = { death = yes }
+}
+pni_kosrae_1178_son = {
+ name = "Pni_map_pni_kosrae_1178_son"
+ dynasty = pni_line_kosrae
+ culture = pni_kosraean
+ rite = pni_sapw
+ father = pni_kosrae_1178
+ trait = education_diplomacy_2
+ 1152.4.5 = { birth = yes }
+ 1178.10.1 = { employer = pni_kosrae_1178 }
+ 1221.8.12 = { death = yes }
+}
+pni_ralik_867 = {
+ name = "Pni_map_pni_ralik_867"
+ dynasty = pni_line_ralik
+ culture = pni_marshallese
+ rite = pni_sapw
+
+ trait = education_martial_2
+ 829.4.5 = { birth = yes }
+ 867.1.1 = { capital = c_pni_ralik }
+ 898.8.12 = { death = yes }
+}
+pni_ralik_867_son = {
+ name = "Pni_map_pni_ralik_867_son"
+ dynasty = pni_line_ralik
+ culture = pni_marshallese
+ rite = pni_sapw
+ father = pni_ralik_867
+ trait = education_stewardship_2
+ 849.4.5 = { birth = yes }
+ 867.1.1 = { employer = pni_ralik_867 }
+ 918.8.12 = { death = yes }
+}
+pni_ralik_1066 = {
+ name = "Pni_map_pni_ralik_1066"
+ dynasty = pni_line_ralik
+ culture = pni_marshallese
+ rite = pni_sapw
+
+ trait = education_stewardship_2
+ 1027.4.5 = { birth = yes }
+ 1066.9.15 = { capital = c_pni_ralik }
+ 1096.8.12 = { death = yes }
+}
+pni_ralik_1066_son = {
+ name = "Pni_map_pni_ralik_1066_son"
+ dynasty = pni_line_ralik
+ culture = pni_marshallese
+ rite = pni_sapw
+ father = pni_ralik_1066
+ trait = education_diplomacy_2
+ 1047.4.5 = { birth = yes }
+ 1066.9.15 = { employer = pni_ralik_1066 }
+ 1116.8.12 = { death = yes }
+}
+pni_ralik_1178 = {
+ name = "Pni_map_pni_ralik_1178"
+ dynasty = pni_line_ralik
+ culture = pni_marshallese
+ rite = pni_sapw
+
+ trait = education_diplomacy_2
+ 1138.4.5 = { birth = yes }
+ 1178.10.1 = { capital = c_pni_ralik }
+ 1207.8.12 = { death = yes }
+}
+pni_ralik_1178_son = {
+ name = "Pni_map_pni_ralik_1178_son"
+ dynasty = pni_line_ralik
+ culture = pni_marshallese
+ rite = pni_sapw
+ father = pni_ralik_1178
+ trait = education_martial_2
+ 1158.4.5 = { birth = yes }
+ 1178.10.1 = { employer = pni_ralik_1178 }
+ 1227.8.12 = { death = yes }
+}
+pni_ratak_867 = {
+ name = "Pni_map_pni_ratak_867"
+ dynasty = pni_line_ratak
+ culture = pni_marshallese
+ rite = pni_sapw
+
+ trait = education_stewardship_2
+ 824.4.5 = { birth = yes }
+ 867.1.1 = { capital = c_pni_ratak }
+ 893.8.12 = { death = yes }
+}
+pni_ratak_867_son = {
+ name = "Pni_map_pni_ratak_867_son"
+ dynasty = pni_line_ratak
+ culture = pni_marshallese
+ rite = pni_sapw
+ father = pni_ratak_867
+ trait = education_diplomacy_2
+ 844.4.5 = { birth = yes }
+ 867.1.1 = { employer = pni_ratak_867 }
+ 913.8.12 = { death = yes }
+}
+pni_ratak_1066 = {
+ name = "Pni_map_pni_ratak_1066"
+ dynasty = pni_line_ratak
+ culture = pni_marshallese
+ rite = pni_sapw
+
+ trait = education_diplomacy_2
+ 1022.4.5 = { birth = yes }
+ 1066.9.15 = { capital = c_pni_ratak }
+ 1091.8.12 = { death = yes }
+}
+pni_ratak_1066_son = {
+ name = "Pni_map_pni_ratak_1066_son"
+ dynasty = pni_line_ratak
+ culture = pni_marshallese
+ rite = pni_sapw
+ father = pni_ratak_1066
+ trait = education_martial_2
+ 1042.4.5 = { birth = yes }
+ 1066.9.15 = { employer = pni_ratak_1066 }
+ 1111.8.12 = { death = yes }
+}
+pni_ratak_1178 = {
+ name = "Pni_map_pni_ratak_1178"
+ dynasty = pni_line_ratak
+ culture = pni_marshallese
+ rite = pni_sapw
+
+ trait = education_martial_2
+ 1133.4.5 = { birth = yes }
+ 1178.10.1 = { capital = c_pni_ratak }
+ 1202.8.12 = { death = yes }
+}
+pni_ratak_1178_son = {
+ name = "Pni_map_pni_ratak_1178_son"
+ dynasty = pni_line_ratak
+ culture = pni_marshallese
+ rite = pni_sapw
+ father = pni_ratak_1178
+ trait = education_stewardship_2
+ 1153.4.5 = { birth = yes }
+ 1178.10.1 = { employer = pni_ratak_1178 }
+ 1222.8.12 = { death = yes }
+}

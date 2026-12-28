@@ -1,0 +1,13 @@
+﻿pni_sapw = {
+ main_rite = pni_sapw
+ faith_details = {
+  religion = pni_religion
+  color = { 15 152 143 }
+  icon = dayawism
+  reformed_icon = reformed_dayawism
+ }
+ eminent_holy_sites = { pni_idehd pni_lelu }
+ holy_sites = { pni_chuuk_lagoon pni_yap_stones pni_majuro }
+ tenets = { tenet_ancestor_worship tenet_sanctity_of_nature tenet_ritual_celebrations }
+ doctrines = { unreformed_faith_doctrine }
+}

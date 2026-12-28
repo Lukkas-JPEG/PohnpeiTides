@@ -1,0 +1,10 @@
+# Full map layers are rebuilt from the player's installation.
+/map_data/
+/gfx/map/
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.log
+*.zip
+/AGENTS.md

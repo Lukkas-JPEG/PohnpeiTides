@@ -1,0 +1,4 @@
+﻿pni_reef_assault = {
+ icon = martial_positive
+ skirmishers_damage_mult = 0.30
+}

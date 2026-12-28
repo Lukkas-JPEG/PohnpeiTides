@@ -1,0 +1,6 @@
+﻿l_english:
+ pni_saudeleur_warriors: "Saudeleur Warriors"
+ pni_saudeleur_warriors_flavor: "#F A volley of smooth basalt stones covers the landing. Bare-chested spearmen close in, their skin slick with coconut oil and their hardwood blades edged with shark teeth bound in sennit. Beneath flower crowns and shell bands, the lines of their inting tell of rank and protection.#!"
+ culture_parameter_unlock_maa_pni_saudeleur: "Can recruit [GetMaA('pni_saudeleur_warriors').GetName] as [men_at_arms|E]"
+ tradition_pni_maritime_name: "$tradition_maritime_way_of_life_name$"
+ tradition_pni_maritime_desc: "Each canoe carries the work of a village. Weavers supply the sails, fishers provision the crew and navigators read the swells between reefs."
