@@ -4,7 +4,7 @@
 
 Start with one of four rival chiefdoms on Pohnpei, take command of the Saudeleur court, or challenge it from across the sea. Bring the islands under one crown and complete **Nan Madol**, a court of basalt walls and canals built on artificial islets.
 
-[Installation](#installation) · [Campaign guide](GUIDE.md) · [County and ruler list](map_integration/counties.csv) · [Report an issue](https://github.com/Lukkas-JPEG/PohnpeiTides/issues)
+[Download PohnpeiTides-v0.1.0.zip](https://github.com/Lukkas-JPEG/PohnpeiTides/releases/download/v0.1.0/PohnpeiTides-v0.1.0.zip) · [Installation](#installation) · [Campaign guide](GUIDE.md) · [County and ruler list](map_integration/counties.csv) · [Report an issue](https://github.com/Lukkas-JPEG/PohnpeiTides/issues)
 
 ![Map of the seven duchies from Belau in the west to the Marshall Islands in the east](map_integration/islands.svg)
 
@@ -32,10 +32,35 @@ The kingdom becomes **Tangata Moana**, the People of the Deep Ocean. The new cul
 
 ## Installation
 
-> **Source release for CK3 Florin 1.21.2.** The installer builds the map on your computer using your own game files. Downloading the ZIP alone does not install the map. Use a new campaign and disable other map replacements.
+**CK3 Florin 1.21.2 · 244 MiB · No Python or installer required**
+
+1. [Download PohnpeiTides-v0.1.0.zip](https://github.com/Lukkas-JPEG/PohnpeiTides/releases/download/v0.1.0/PohnpeiTides-v0.1.0.zip). Choose this named asset on the [release page](https://github.com/Lukkas-JPEG/PohnpeiTides/releases/tag/v0.1.0). GitHub’s automatic **Source code** archives omit the prebuilt map.
+2. Close CK3 and its launcher. If you already have a local copy, move the old folder and matching descriptor somewhere safe first.
+3. Extract both items directly into your CK3 user **mod** directory. On Windows, check that the two entries sit side by side as shown below.
+
+   ~~~text
+   Documents/Paradox Interactive/Crusader Kings III/mod/
+   ├── PohnpeiTides.mod
+   └── PohnpeiTides/
+       ├── descriptor.mod
+       ├── common/
+       ├── gfx/
+       ├── history/
+       ├── localization/
+       └── map_data/
+   ~~~
+
+4. Add **Tides of Pohnpei** to your launcher playset, disable other map replacements and start a new campaign. Find Pohnpei east of Chuuk.
+
+If the launcher cannot find the mod, check for an extra folder named after the ZIP. The external descriptor points to `mod/PohnpeiTides`.
+
+<details>
+<summary>Optional · Build the map from source</summary>
+
+Use these steps only for a separate development copy. The map builder reads your own CK3 installation and overwrites generated files inside the project.
 
 1. Install 64-bit Python 3.10 or 3.11. Close CK3 and its launcher.
-2. [Download the ZIP](https://github.com/Lukkas-JPEG/PohnpeiTides/archive/refs/heads/main.zip) or clone this repository. Rename the extracted folder to **PohnpeiTides** and put it in your CK3 user mod directory. On Windows, the folder layout should look like this.
+2. [Download the source ZIP](https://github.com/Lukkas-JPEG/PohnpeiTides/archive/refs/heads/main.zip) or clone this repository. Rename the extracted folder to **PohnpeiTides** and put it in your CK3 user mod directory. On Windows, the folder layout should look like this.
 
    ~~~text
    Documents/Paradox Interactive/Crusader Kings III/mod/
@@ -55,7 +80,7 @@ The kingdom becomes **Tangata Moana**, the People of the Deep Ocean. The new cul
 4. Wait for the verification checks to pass. The installer creates **PohnpeiTides.mod** beside the project folder. If that descriptor already exists, it is preserved. Check its path if you moved the mod.
 5. Enable **Tides of Pohnpei** in your playset and start a fresh campaign. Find Pohnpei east of Chuuk.
 
-The installer reads the game installation and writes the generated layers into the mod. Rebuilding overwrites generated map and history files. Keep local edits backed up and keep the generated CK3 layers out of public uploads.
+</details>
 
 ## Testing and project status
 
